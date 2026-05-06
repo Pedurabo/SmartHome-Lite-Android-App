@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "178134312529",
+    "project_id": "smarthome-lite-e3735",
+    "storage_bucket": "smarthome-lite-e3735.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178134312529:android:e084c3fbbef2402a917a70",
+        "android_client_info": {
+          "package_name": "com.example.smarthome_lite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-5sdH23LGpK4wejBlaGKnPN6PPlQqE1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
